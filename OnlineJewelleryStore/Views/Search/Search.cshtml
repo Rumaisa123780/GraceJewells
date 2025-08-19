@@ -1,0 +1,106 @@
+﻿@model List<OnlineJewelleryStore.Models.ItemMst>
+@{
+    Layout = "~/Views/Shared/_UserLayout.cshtml";
+}
+
+<section class="products section bg-white">
+    <div class="container">
+        <div class="row">
+            <div class="title text-center">
+                <h2>Search Results for "@ViewBag.SearchTerm"</h2>
+            </div>
+        </div>
+        <div class="row">
+            @if (Model.Any())
+            {
+                @foreach (var item in Model)
+                {
+                    var productType = item.Prod?.ProdType;
+
+                    if (productType == "Diamond")
+                    {
+                        var diamond = item.DiamondMsts.FirstOrDefault();
+                        if (diamond != null)
+                        {
+                            <div class="col-md-4">
+                                <div class="product-item">
+                                    <div class="product-thumb">
+                                        <img class="img-responsive" src="~/Uploads/@diamond.DimImg" alt="Diamond" />
+                                        <div class="preview-meta">
+                                            <ul>
+                                                <li>
+                                                    <a asp-controller="User" asp-action="DiamondSingleProduct" asp-route-id="@diamond.DimId"><i class="tf-ion-android-cart"></i></a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="product-content">
+                                        <h4>@diamond.DimName</h4>
+                                        <p class="price">Rs. @diamond.DimAmt</p>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    }
+                    else if (productType == "Gold")
+                    {
+                        var gold = item.GoldMsts.FirstOrDefault();
+                        if (gold != null)
+                        {
+                            <div class="col-md-4">
+                                <div class="product-item">
+                                    <div class="product-thumb">
+                                        <img class="img-responsive" src="~/Uploads/@gold.GoldImg" alt="Gold" />
+                                        <div class="preview-meta">
+                                            <ul>
+                                                <li>
+                                                    <a asp-controller="User" asp-action="GoldSingleProduct" asp-route-id="@gold.GoldId"><i class="tf-ion-android-cart"></i></a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="product-content">
+                                        <h4>@gold.GoldName</h4>
+                                        <p class="price">Rs. @gold.GoldAmt</p>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    }
+                    else if (productType == "Stone")
+                    {
+                        var stone = item.StoneMsts.FirstOrDefault();
+                        if (stone != null)
+                        {
+                            <div class="col-md-4">
+                                <div class="product-item">
+                                    <div class="product-thumb">
+                                        <img class="img-responsive" src="~/Uploads/@stone.StoneImg" alt="Stone" />
+                                        <div class="preview-meta">
+                                            <ul>
+                                                <li>
+                                                    <a asp-controller="User" asp-action="StoneSingleProduct" asp-route-id="@stone.StoneId"><i class="tf-ion-android-cart"></i></a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="product-content">
+                                        <h4>@stone.StoneName</h4>
+                                        <p class="price">Rs. @stone.StoneAmt</p>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    }
+                }
+            }
+            else
+            {
+                <div class="alert alert-warning text-center">
+                    No search found for "@ViewBag.SearchTerm"
+                </div>
+            }
+        </div>
+    </div>
+</section>
+

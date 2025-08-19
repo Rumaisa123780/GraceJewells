@@ -1,0 +1,40 @@
+﻿@model IEnumerable<OnlineJewelleryStore.Models.CertifyMst>
+<div class="list-container">
+    <div class="list-table">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2>Manage Certification</h2>
+            <a asp-controller="Certification" asp-action="Create" class="btn btn-create px-4">
+                + Add Certification
+            </a>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Certification ID</th>
+                        <th>Certification Type</th>
+                        <th style="width: 100px;">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>CERT-@item.CertifyId</td>
+                            <td>@item.CertifyType</td>
+                            <td class="action-buttons">
+                                <a asp-controller="Certification" asp-action="Edit" asp-route-id="@item.CertifyId" class="btn-icon" title="Edit">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <a asp-controller="Certification" asp-action="Delete" asp-route-id="@item.CertifyId" class="btn-icon" title="Delete">
+                                    <i class="fas fa-trash-alt"></i>
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

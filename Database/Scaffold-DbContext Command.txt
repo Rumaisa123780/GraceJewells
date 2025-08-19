@@ -1,0 +1,4 @@
+Scaffold-DbContext "Server=localhost;Database=OnlineJewelleryDB;User Id=sa;Password=server1234;TrustServerCertificate=True;Encrypt=True;" Microsoft.EntityFrameworkCore.SqlServer -OutputDir Models -Force
+
+    
+

@@ -1,0 +1,69 @@
+﻿@model IEnumerable<OnlineJewelleryStore.Models.GoldMst>
+<div class="list-container">
+    <div class="list-table">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2>Manage Gold</h2>
+            <a asp-controller="Gold" asp-action="Create" class="btn btn-create px-4">
+                + Add Gold
+            </a>
+        </div>
+        <div class="table-responsive">
+            <table class="table align-middle text-center" style="table-layout: fixed; min-width: 1100px;">
+                <colgroup>
+                    <col style="width: 100px;" />
+                    <col style="width: 120px;" />
+                    <col style="width: 200px;" />
+                    <col style="width: 80px;" />
+                    <col style="width: 100px;" />
+                    <col style="width: 100px;" />
+                    <col style="width: 100px;" />
+                    <col style="width: 120px;" />
+                    <col style="width: 100px;" />
+                    <col style="width: 130px;" />
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th>Gold Code</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                        <th>Carat</th>
+                        <th>Weight</th>
+                        <th>Purity</th>
+                        <th>Price</th>
+                        <th>Image</th>
+                        <th>Style Code</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>GOLD-@item.GoldId</td>
+                            <td class="text-wrap">@item.GoldName</td>
+                            <td class="text-wrap">@item.GoldDescription</td>
+                            <td>@item.GoldCarat</td>
+                            <td>@item.GoldWeight</td>
+                            <td>@item.GoldPurity</td>
+                            <td>Rs. @item.GoldAmt</td>
+                            <td>
+                                <img src="~/Uploads/@item.GoldImg" alt="Gold Image" class="img-fluid rounded" style="max-width: 100px;" />
+                            </td>
+                            <td>STY-@item.StyleCodeNavigation?.StyleCode</td>
+                            <td class="action-buttons">
+                                <div class="d-flex justify-content-center align-items-center gap-2">
+                                    <a asp-controller="Gold" asp-action="Edit" asp-route-id="@item.GoldId" class="btn-icon" title="Edit">
+                                        <i class="fas fa-edit"></i>
+                                    </a>
+                                    <a asp-controller="Gold" asp-action="Delete" asp-route-id="@item.GoldId" class="btn-icon" title="Delete" onclick="return confirm('Are you sure you want to delete this gold item?');">
+                                        <i class="fas fa-trash-alt"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

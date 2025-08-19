@@ -1,0 +1,66 @@
+﻿@model IEnumerable<OnlineJewelleryStore.Models.OrderMst>
+@{
+	Layout = "~/Views/Shared/_UserLayout.cshtml";
+}
+<section class="page-header">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12">
+				<div class="content">
+					<h1 class="page-name">My Orders</h1>
+					<ol class="breadcrumb">
+						<li><a asp-controller="User" asp-action="Index">Home</a></li>
+						<li class="active">Orders</li>
+					</ol>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<section class="user-dashboard page-wrapper">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12">
+				<div class="dashboard-wrapper user-dashboard">
+					<div class="table-responsive">
+						@if (ViewBag.Message != null)
+{
+							<div class="alert alert-warning">
+			   @ViewBag.Message
+			 </div>
+			}
+				else
+				{
+						<table class="table">
+							<thead>
+								<tr>
+									<th>Order ID</th>
+									<th>Date</th>
+									<th>Full Name</th>
+									<th>Address</th>
+									<th>City</th>
+									<th>Total Amount</th>
+								</tr>
+							</thead>
+							<tbody>
+								@foreach (var item in Model)
+								{
+									<tr>
+										<td>ORD-@item.OrderId</td>
+										<td>@item.OrderDate</td>
+										<td>@item.FullName</td>
+										<td>@item.Address</td>
+										<td>@item.City</td>
+										<td>Rs. @item.TotalAmount</td>
+									</tr>
+								}
+							</tbody>
+						</table>
+						}
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+

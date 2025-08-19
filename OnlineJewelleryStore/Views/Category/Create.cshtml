@@ -1,0 +1,29 @@
+﻿@model OnlineJewelleryStore.Models.CatMst
+
+
+<div class="form-container">
+    <div class="custom-card">
+        <h2>Add New Category</h2>
+
+        <form asp-controller="Category" asp-action="Create" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="CatName" class="form-label">Category Name</label>
+                <input asp-for="CatName" class="form-control" placeholder="e.g. Necklace, Rings" />
+                <span asp-validation-for="CatName" class="text-danger"></span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mt-4">
+                <a asp-controller="Category" asp-action="List" class="btn-back">← Back to List</a>
+                <button type="submit" class="btn btn-create px-4">Create</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+ }

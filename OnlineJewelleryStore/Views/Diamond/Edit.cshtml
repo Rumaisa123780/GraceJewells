@@ -1,0 +1,91 @@
+﻿@model OnlineJewelleryStore.Models.DiamondMst
+<div class="form-container">
+    <div class="custom-card">
+        <h2>Edit Diamond Detail</h2>
+
+        <form asp-controller="Diamond" asp-action="Edit" method="post" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <input type="hidden" asp-for="DimId" />
+            <input type="hidden" asp-for="StyleCode" />
+
+            <div class="mb-3">
+                <label asp-for="DimName" class="form-label">Diamond Name</label>
+                <input asp-for="DimName" class="form-control" />
+                <span asp-validation-for="DimName" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DimDescription" class="form-label">Description</label>
+                <input asp-for="DimDescription" class="form-control" />
+                <span asp-validation-for="DimDescription" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DimCrt" class="form-label">Carat</label>
+                <input asp-for="DimCrt" class="form-control" />
+                <span asp-validation-for="DimCrt" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DimSize" class="form-label">Size</label>
+                <input asp-for="DimSize" class="form-control" />
+                <span asp-validation-for="DimSize" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DimQlty" class="form-label">Quality</label>
+                <input asp-for="DimQlty" class="form-control" />
+                <span asp-validation-for="DimQlty" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DimType" class="form-label">Type</label>
+                <input asp-for="DimType" class="form-control" />
+                <span asp-validation-for="DimType" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DimSubType" class="form-label">Sub Type</label>
+                <input asp-for="DimSubType" class="form-control" />
+                <span asp-validation-for="DimSubType" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DimWeight" class="form-label">Weight</label>
+                <input asp-for="DimWeight" class="form-control" />
+                <span asp-validation-for="DimWeight" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Current Image</label><br />
+                <img src="~/uploads/@Model.DimImg" width="100" class="rounded shadow-sm mb-2" alt="Current Image" />
+                <input type="hidden" value="@Model.DimImg" name="oldImage" />
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DimAmt" class="form-label">Price</label>
+                <input asp-for="DimAmt" class="form-control" />
+                <span asp-validation-for="DimAmt" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DimImg" class="form-label">Upload New Image</label>
+                <input asp-for="DimImg" type="file" name="file" class="form-control" />
+                <span asp-validation-for="DimImg" class="text-danger"></span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mt-4">
+                <a asp-controller="Diamond" asp-action="List" class="btn-back">← Back to List</a>
+                <button type="submit" class="btn btn-create px-4">Save</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+ }
+

@@ -1,0 +1,198 @@
+﻿@inject IHttpContextAccessor HttpContextAccessor
+
+@{
+    var userName = Context.Session.GetString("UserName");
+    var userId = Context.Session.GetString("UserId");
+    var role = Context.Session.GetString("Role");
+    var profileimage = Context.Session.GetString("ProfileImage");
+
+}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>GRACE JEWELLS</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="~/Admin/img/favicon.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="~/Admin/lib/owlcarousel/Admin/owl.carousel.min.css" rel="stylesheet">
+    <link href="~/Admin/lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="~/Admin/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="~/Admin/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="d-flex min-vh-100 bg-color">
+        <!-- Sidebar Start -->
+        <div class="sidebar pe-4 pb-3">
+            <nav class="navbar light-bg">
+                 <a asp-controller="Home" asp-action="Index" class="navbar-brand mb-4"> 
+                      <img src="~/Admin/img/logo.png" width="200px" alt="Alternate Text" />   
+                 </a> 
+
+
+
+                <div class="d-flex align-items-center ms-4 mb-4">
+                    <div class="position-relative">
+                        <img class="rounded-circle" src="~/Uploads/@profileimage" alt="" style="width: 40px; height: 40px;">
+                        <div class="bg-success rounded-circle border border-2 border-white position-absolute end-0 bottom-0 p-1"></div>
+                    </div>
+                    <div class="ms-3">
+                        <h6 class="mb-0">@userName</h6>
+                        <span>@role</span>
+                    </div>
+                </div>
+                <div class="navbar-nav w-100">
+                    <a asp-controller="Home" asp-action="Index" class="nav-item nav-link active"><i class="fa fa-home me-2"></i>Dashboard</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fa fa-tags me-2"></i>Brands</a>
+                        <div class="dropdown-menu bg-transparent border-0">
+                            <a asp-controller="Brand" asp-action="Create" class="dropdown-item">Create Brand</a>
+                            <a asp-controller="Brand" asp-action="List" class="dropdown-item">Manage Brand</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fa fa-layer-group me-2"></i>Categories</a>
+                        <div class="dropdown-menu bg-transparent border-0">
+                            <a asp-controller="Category" asp-action="Create" class="dropdown-item">Create Category</a>
+                            <a asp-controller="Category" asp-action="List" class="dropdown-item">Manage Category</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fa fa-shield-alt me-2"></i>Certification</a>
+                        <div class="dropdown-menu bg-transparent border-0">
+                            <a asp-controller="Certification" asp-action="Create" class="dropdown-item">Create Certification</a>
+                            <a asp-controller="Certification" asp-action="List" class="dropdown-item">Manage Certification</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fa fa-cubes me-2"></i>Product Type</a>
+                        <div class="dropdown-menu bg-transparent border-0">
+                            <a asp-controller="Product" asp-action="Create" class="dropdown-item">Create Product</a>
+                            <a asp-controller="Product" asp-action="List" class="dropdown-item">Manage Product</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fa fa-box me-2"></i>Item</a>
+                        <div class="dropdown-menu bg-transparent border-0">
+                            <a asp-controller="Item" asp-action="Create" class="dropdown-item">Create Item</a>
+                            <a asp-controller="Item" asp-action="List" class="dropdown-item">Manage Item</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fa fa-gem me-2"></i>Diamond</a>
+                        <div class="dropdown-menu bg-transparent border-0">
+                            <a asp-controller="Diamond" asp-action="Create" class="dropdown-item">Create Diamond</a>
+                            <a asp-controller="Diamond" asp-action="List" class="dropdown-item">Manage Diamond</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fa fa-coins me-2"></i>Gold</a>
+                        <div class="dropdown-menu bg-transparent border-0">
+                            <a asp-controller="Gold" asp-action="Create" class="dropdown-item">Create Gold</a>
+                            <a asp-controller="Gold" asp-action="List" class="dropdown-item">Manage Gold</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fa fa-star me-2"></i>Stone</a>
+                        <div class="dropdown-menu bg-transparent border-0">
+                            <a asp-controller="Stone" asp-action="Create" class="dropdown-item">Create Stone</a>
+                            <a asp-controller="Stone" asp-action="List" class="dropdown-item">Manage Stone</a>
+                        </div>
+                    </div>
+                    <a asp-controller="Inquiry" asp-action="Inquiry" class="nav-item nav-link"><i class="fa fa-file-alt me-2"></i>Inquiry</a>
+                </div>
+            </nav>
+        </div>
+        <!-- Sidebar End -->
+        <!-- Content Start -->
+        <div class="content d-flex flex-column flex-grow-1">
+            <!-- Navbar Start -->
+            <nav class="navbar navbar-expand light-bg sticky-top px-4 py-0">
+                <a asp-controller="Home" asp-action="Index" class="navbar-brand d-flex d-lg-none me-4">
+                    <h2 class="text-primary mb-0"><i class="fa fa-hashtag"></i></h2>
+                </a>
+                <a href="#" class="sidebar-toggler btn-back flex-shrink-0">
+                    <i class="fa fa-bars"></i>
+                </a>
+                <div class="navbar-nav align-items-center ms-auto">
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                            <img class="rounded-circle me-lg-2" src="~/uploads/@profileimage" alt="User" style="width: 40px; height: 40px;">
+                            <span class="d-none d-lg-inline-flex">@userName</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end light-bg border-0 rounded-0 rounded-bottom m-0">
+                            <a asp-controller="AdminAuth" asp-action="AdminProfile" class="dropdown-item">
+                                <i class="fa fa-user-circle me-2"></i> Profile
+                            </a>
+                            <a asp-controller="AdminAuth" asp-action="Logout" class="dropdown-item">
+                                <i class="fa fa-sign-out-alt me-2"></i> Logout
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+            </nav>
+            <!-- Navbar End -->
+
+
+            <div class="flex-grow-1 bg-color">
+            @RenderBody()
+        </div>
+
+            <!-- Footer Start -->
+            <div class="container-fluid pt-4 px-4 mt-auto bg-color">
+                <div class="light-bg rounded-top p-4">
+                    <div class="row">
+                        <div class="col-12 col-sm-6 text-center text-sm-start">
+                            © 2025 Grace Jewells. All rights reserved.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Footer End -->
+        </div>
+        <!-- Content End -->
+    </div>
+
+
+
+
+        <!-- JavaScript Libraries -->
+        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="~/Admin/lib/chart/chart.min.js"></script>
+        <script src="~/Admin/lib/easing/easing.min.js"></script>
+        <script src="~/Admin/lib/waypoints/waypoints.min.js"></script>
+        <script src="~/Admin/lib/owlcarousel/owl.carousel.min.js"></script>
+        <script src="~/Admin/lib/tempusdominus/js/moment.min.js"></script>
+        <script src="~/Admin/lib/tempusdominus/js/moment-timezone.min.js"></script>
+        <script src="~/Admin/lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+        <!-- Template Javascript -->
+        <script src="~/Admin/js/main.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+
+</html>

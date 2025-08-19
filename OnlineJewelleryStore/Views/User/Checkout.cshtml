@@ -1,0 +1,80 @@
+﻿@model OnlineJewelleryStore.Models.OrderMst
+
+@{
+    Layout = "~/Views/Shared/_UserLayout.cshtml";
+}
+<section class="page-header">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="content">
+                    <h1 class="page-name">Checkout</h1>
+                    <ol class="breadcrumb">
+                        <li><a asp-controller="User" asp-action="Index">Home</a></li>
+                        <li class="active">checkout</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="page-wrapper">
+    <div class="checkout shopping">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="block billing-details">
+                        <h4 class="widget-title">Order Details</h4>
+                        <form class="checkout-form" asp-controller="User" asp-action="PlaceOrder" method="post">
+                            <div class="form-group">
+                                <label for="full_name">Full Name</label>
+                                <input asp-for="FullName" type="text" class="form-control" id="full_name" placeholder="">
+                                <span asp-validation-for="FullName" class="text-danger"></span>
+                            </div>
+                            <div class="checkout-country-code clearfix">
+                                <div class="form-group">
+                                    <label for="user_post_code">Address</label>
+                                    <input asp-for="Address" type="text" class="form-control" id="user_post_code" name="address" value="">
+                                    <span asp-validation-for="Address" class="text-danger"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="user_city">City</label>
+                                    <input asp-for="City" type="text" class="form-control" id="user_city" name="city" value="">
+                                    <span asp-validation-for="City" class="text-danger"></span>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-main mt-20">Place Order</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="product-checkout-details">
+                        <div class="block">
+                            <h4 class="widget-title">Order Summary</h4>
+                            @foreach (var item in ViewBag.CartItems as List<OnlineJewelleryStore.Models.CartViewModel>)
+                            {
+                                <div class="media product-card">
+                                    <img class="mr-2" src="~/Uploads/@item.Image" width="60" />
+                                    <div class="media-body">
+                                        <h6>@item.ProductName</h6>
+                                        <p>Qty: @item.Quantity × Rs. @item.Price = <strong>Rs. @item.Total</strong></p>
+                                    </div>
+                                </div>
+                            }
+                            <div class="summary-total">
+                                <span>Total</span>
+                                <span>Rs. @ViewBag.TotalAmount</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

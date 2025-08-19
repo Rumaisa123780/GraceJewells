@@ -1,0 +1,1157 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\OnlineJewelleryStore.bundle.scp.css",
+      "PackagePath": "staticwebassets\\OnlineJewelleryStore.59comxd0e4.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\Admin\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\css\\style.css",
+      "PackagePath": "staticwebassets\\Admin\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\img\\Logo.jpg",
+      "PackagePath": "staticwebassets\\Admin\\img\\Logo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\img\\favicon.png",
+      "PackagePath": "staticwebassets\\Admin\\img\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\img\\logo.png",
+      "PackagePath": "staticwebassets\\Admin\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\js\\main.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\chart\\chart.min.js",
+      "PackagePath": "staticwebassets\\Admin\\lib\\chart\\chart.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\easing\\easing.js",
+      "PackagePath": "staticwebassets\\Admin\\lib\\easing\\easing.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\easing\\easing.min.js",
+      "PackagePath": "staticwebassets\\Admin\\lib\\easing\\easing.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\owlcarousel\\LICENSE",
+      "PackagePath": "staticwebassets\\Admin\\lib\\owlcarousel"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\owlcarousel\\assets\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\Admin\\lib\\owlcarousel\\assets\\ajax-loader.gif"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\owlcarousel\\assets\\owl.carousel.css",
+      "PackagePath": "staticwebassets\\Admin\\lib\\owlcarousel\\assets\\owl.carousel.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\owlcarousel\\assets\\owl.carousel.min.css",
+      "PackagePath": "staticwebassets\\Admin\\lib\\owlcarousel\\assets\\owl.carousel.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\owlcarousel\\assets\\owl.theme.default.css",
+      "PackagePath": "staticwebassets\\Admin\\lib\\owlcarousel\\assets\\owl.theme.default.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\owlcarousel\\assets\\owl.theme.default.min.css",
+      "PackagePath": "staticwebassets\\Admin\\lib\\owlcarousel\\assets\\owl.theme.default.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\owlcarousel\\assets\\owl.theme.green.css",
+      "PackagePath": "staticwebassets\\Admin\\lib\\owlcarousel\\assets\\owl.theme.green.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\owlcarousel\\assets\\owl.theme.green.min.css",
+      "PackagePath": "staticwebassets\\Admin\\lib\\owlcarousel\\assets\\owl.theme.green.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\owlcarousel\\assets\\owl.video.play.png",
+      "PackagePath": "staticwebassets\\Admin\\lib\\owlcarousel\\assets\\owl.video.play.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\owlcarousel\\owl.carousel.js",
+      "PackagePath": "staticwebassets\\Admin\\lib\\owlcarousel\\owl.carousel.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\owlcarousel\\owl.carousel.min.js",
+      "PackagePath": "staticwebassets\\Admin\\lib\\owlcarousel\\owl.carousel.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\tempusdominus\\css\\tempusdominus-bootstrap-4.css",
+      "PackagePath": "staticwebassets\\Admin\\lib\\tempusdominus\\css\\tempusdominus-bootstrap-4.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\tempusdominus\\css\\tempusdominus-bootstrap-4.min.css",
+      "PackagePath": "staticwebassets\\Admin\\lib\\tempusdominus\\css\\tempusdominus-bootstrap-4.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\tempusdominus\\js\\moment-timezone.min.js",
+      "PackagePath": "staticwebassets\\Admin\\lib\\tempusdominus\\js\\moment-timezone.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\tempusdominus\\js\\moment.min.js",
+      "PackagePath": "staticwebassets\\Admin\\lib\\tempusdominus\\js\\moment.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\tempusdominus\\js\\tempusdominus-bootstrap-4.js",
+      "PackagePath": "staticwebassets\\Admin\\lib\\tempusdominus\\js\\tempusdominus-bootstrap-4.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\tempusdominus\\js\\tempusdominus-bootstrap-4.min.js",
+      "PackagePath": "staticwebassets\\Admin\\lib\\tempusdominus\\js\\tempusdominus-bootstrap-4.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\waypoints\\links.php",
+      "PackagePath": "staticwebassets\\Admin\\lib\\waypoints\\links.php"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\lib\\waypoints\\waypoints.min.js",
+      "PackagePath": "staticwebassets\\Admin\\lib\\waypoints\\waypoints.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_accordion.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_accordion.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_alert.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_alert.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_badge.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_badge.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_breadcrumb.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_breadcrumb.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_button-group.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_button-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_buttons.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_card.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_card.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_carousel.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_carousel.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_close.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_close.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_containers.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_containers.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_dropdown.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_dropdown.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_forms.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_functions.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_functions.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_grid.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_grid.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_helpers.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_helpers.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_images.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_images.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_list-group.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_list-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_mixins.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_mixins.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_modal.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_modal.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_nav.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_nav.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_navbar.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_navbar.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_offcanvas.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_offcanvas.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_pagination.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_pagination.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_popover.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_popover.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_progress.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_progress.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_reboot.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_reboot.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_root.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_root.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_spinners.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_spinners.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_tables.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_tables.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_toasts.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_toasts.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_tooltip.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_tooltip.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_transitions.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_transitions.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_type.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_type.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_utilities.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\_variables.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\_variables.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\bootstrap-grid.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\bootstrap-grid.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\bootstrap-reboot.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\bootstrap-reboot.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\bootstrap-utilities.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\bootstrap-utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\bootstrap.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\bootstrap.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\forms\\_floating-labels.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\forms\\_floating-labels.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\forms\\_form-check.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\forms\\_form-check.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\forms\\_form-control.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\forms\\_form-control.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\forms\\_form-range.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\forms\\_form-range.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\forms\\_form-select.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\forms\\_form-select.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\forms\\_form-text.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\forms\\_form-text.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\forms\\_input-group.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\forms\\_input-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\forms\\_labels.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\forms\\_labels.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\forms\\_validation.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\forms\\_validation.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\helpers\\_clearfix.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\helpers\\_clearfix.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\helpers\\_colored-links.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\helpers\\_colored-links.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\helpers\\_position.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\helpers\\_position.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\helpers\\_ratio.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\helpers\\_ratio.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\helpers\\_stretched-link.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\helpers\\_stretched-link.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\helpers\\_text-truncation.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\helpers\\_text-truncation.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\helpers\\_visually-hidden.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\helpers\\_visually-hidden.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_alert.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_alert.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_border-radius.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_border-radius.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_box-shadow.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_box-shadow.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_breakpoints.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_breakpoints.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_buttons.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_caret.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_caret.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_clearfix.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_clearfix.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_color-scheme.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_color-scheme.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_container.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_container.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_deprecate.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_deprecate.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_forms.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_gradients.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_gradients.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_grid.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_grid.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_image.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_image.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_list-group.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_list-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_lists.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_lists.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_pagination.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_pagination.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_reset-text.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_reset-text.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_resize.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_resize.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_table-variants.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_table-variants.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_text-truncate.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_text-truncate.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_transition.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_transition.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_utilities.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\mixins\\_visually-hidden.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\mixins\\_visually-hidden.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\utilities\\_api.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\utilities\\_api.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Admin\\scss\\bootstrap\\scss\\vendor\\_rfs.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\bootstrap\\scss\\vendor\\_rfs.scss"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\Cliara Dimaond Bracelet.png",
+      "PackagePath": "staticwebassets\\Uploads\\Cliara Dimaond Bracelet.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\Dazzle Diamond Earrings.png",
+      "PackagePath": "staticwebassets\\Uploads\\Dazzle Diamond Earrings.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\Diamond Necklace.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\Diamond Necklace.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\Ekisha22KTGoldRing.png",
+      "PackagePath": "staticwebassets\\Uploads\\Ekisha22KTGoldRing.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\Folina Diamond Bracelet.png",
+      "PackagePath": "staticwebassets\\Uploads\\Folina Diamond Bracelet.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\IMG-20250730-WA0002.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\IMG-20250730-WA0002.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\IMG-20250730-WA0003.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\IMG-20250730-WA0003.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\IMG-20250730-WA0004.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\IMG-20250730-WA0004.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\IMG-20250730-WA0005.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\IMG-20250730-WA0005.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\IMG-20250730-WA0006.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\IMG-20250730-WA0006.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\KR01810-2Y0000_1_lar.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\KR01810-2Y0000_1_lar.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\KR01815-2Y0000_11_listfront.png",
+      "PackagePath": "staticwebassets\\Uploads\\KR01815-2Y0000_11_listfront.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\KR01843-2Y0000_11_listfront.png",
+      "PackagePath": "staticwebassets\\Uploads\\KR01843-2Y0000_11_listfront.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\LioraLoveSolitaireNecklaces.png",
+      "PackagePath": "staticwebassets\\Uploads\\LioraLoveSolitaireNecklaces.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\MEMPHIS GRIZZLIES LOGO.png",
+      "PackagePath": "staticwebassets\\Uploads\\MEMPHIS GRIZZLIES LOGO.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\RasaDiamondBracelet.png",
+      "PackagePath": "staticwebassets\\Uploads\\RasaDiamondBracelet.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\Shine Diamond Earrings.png",
+      "PackagePath": "staticwebassets\\Uploads\\Shine Diamond Earrings.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\default-user.png",
+      "PackagePath": "staticwebassets\\Uploads\\default-user.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\ftwo.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\ftwo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\goldbracelet1.png",
+      "PackagePath": "staticwebassets\\Uploads\\goldbracelet1.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\goldbracelet2.png",
+      "PackagePath": "staticwebassets\\Uploads\\goldbracelet2.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\goldearrings.png",
+      "PackagePath": "staticwebassets\\Uploads\\goldearrings.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\goldearrings2.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\goldearrings2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\goldearrings3.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\goldearrings3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\ruby stone.jpeg",
+      "PackagePath": "staticwebassets\\Uploads\\ruby stone.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stonebracelet1.png",
+      "PackagePath": "staticwebassets\\Uploads\\stonebracelet1.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stonebracelet2.png",
+      "PackagePath": "staticwebassets\\Uploads\\stonebracelet2.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stonebracelet3.png",
+      "PackagePath": "staticwebassets\\Uploads\\stonebracelet3.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stonebracelet4.png",
+      "PackagePath": "staticwebassets\\Uploads\\stonebracelet4.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stoneearring1.png",
+      "PackagePath": "staticwebassets\\Uploads\\stoneearring1.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stoneearring2.png",
+      "PackagePath": "staticwebassets\\Uploads\\stoneearring2.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stoneearring3.png",
+      "PackagePath": "staticwebassets\\Uploads\\stoneearring3.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stonenecklace1.png",
+      "PackagePath": "staticwebassets\\Uploads\\stonenecklace1.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stonenecklace2.png",
+      "PackagePath": "staticwebassets\\Uploads\\stonenecklace2.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stonenecklace3.png",
+      "PackagePath": "staticwebassets\\Uploads\\stonenecklace3.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stonering.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\stonering.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stonering1.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\stonering1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stonering2.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\stonering2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stonering2.png",
+      "PackagePath": "staticwebassets\\Uploads\\stonering2.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\Uploads\\stonering3.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\stonering3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\css\\home.css",
+      "PackagePath": "staticwebassets\\User\\css\\home.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\css\\home.css.map",
+      "PackagePath": "staticwebassets\\User\\css\\home.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\css\\style.css",
+      "PackagePath": "staticwebassets\\User\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\css\\style.css.map",
+      "PackagePath": "staticwebassets\\User\\css\\style.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\blog\\blog1.webp",
+      "PackagePath": "staticwebassets\\User\\images\\blog\\blog1.webp"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\blog\\blog2.jpg",
+      "PackagePath": "staticwebassets\\User\\images\\blog\\blog2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\blog\\blog3.jpg",
+      "PackagePath": "staticwebassets\\User\\images\\blog\\blog3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\blog\\blog4.webp",
+      "PackagePath": "staticwebassets\\User\\images\\blog\\blog4.webp"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\blog\\blog5.png",
+      "PackagePath": "staticwebassets\\User\\images\\blog\\blog5.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\category\\Stone.jpeg",
+      "PackagePath": "staticwebassets\\User\\images\\category\\Stone.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\category\\diamond.jpg",
+      "PackagePath": "staticwebassets\\User\\images\\category\\diamond.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\category\\diamond1.jpg",
+      "PackagePath": "staticwebassets\\User\\images\\category\\diamond1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\category\\gold.jpeg",
+      "PackagePath": "staticwebassets\\User\\images\\category\\gold.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\slider\\Gold.jpg",
+      "PackagePath": "staticwebassets\\User\\images\\slider\\Gold.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\slider\\about.jpg",
+      "PackagePath": "staticwebassets\\User\\images\\slider\\about.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\slider\\jewlery.jpg",
+      "PackagePath": "staticwebassets\\User\\images\\slider\\jewlery.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\slider\\silver.jpg",
+      "PackagePath": "staticwebassets\\User\\images\\slider\\silver.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\team\\muneeb.jpg",
+      "PackagePath": "staticwebassets\\User\\images\\team\\muneeb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\images\\team\\team2.jpeg",
+      "PackagePath": "staticwebassets\\User\\images\\team\\team2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\js\\script.js",
+      "PackagePath": "staticwebassets\\User\\js\\script.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\animate\\animate.css",
+      "PackagePath": "staticwebassets\\User\\plugins\\animate\\animate.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\bootstrap-touchspin\\demo\\demo.css",
+      "PackagePath": "staticwebassets\\User\\plugins\\bootstrap-touchspin\\demo\\demo.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\bootstrap-touchspin\\demo\\favicon.ico",
+      "PackagePath": "staticwebassets\\User\\plugins\\bootstrap-touchspin\\demo\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\bootstrap-touchspin\\demo\\index.html",
+      "PackagePath": "staticwebassets\\User\\plugins\\bootstrap-touchspin\\demo\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\bootstrap-touchspin\\dist\\jquery.bootstrap-touchspin.css",
+      "PackagePath": "staticwebassets\\User\\plugins\\bootstrap-touchspin\\dist\\jquery.bootstrap-touchspin.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\bootstrap-touchspin\\dist\\jquery.bootstrap-touchspin.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\bootstrap-touchspin\\dist\\jquery.bootstrap-touchspin.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\bootstrap-touchspin\\dist\\jquery.bootstrap-touchspin.min.css",
+      "PackagePath": "staticwebassets\\User\\plugins\\bootstrap-touchspin\\dist\\jquery.bootstrap-touchspin.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\bootstrap-touchspin\\dist\\jquery.bootstrap-touchspin.min.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\bootstrap-touchspin\\dist\\jquery.bootstrap-touchspin.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\bootstrap-touchspin\\src\\jquery.bootstrap-touchspin.css",
+      "PackagePath": "staticwebassets\\User\\plugins\\bootstrap-touchspin\\src\\jquery.bootstrap-touchspin.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\bootstrap-touchspin\\src\\jquery.bootstrap-touchspin.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\bootstrap-touchspin\\src\\jquery.bootstrap-touchspin.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\User\\plugins\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\ekko-lightbox\\dist\\ekko-lightbox.css",
+      "PackagePath": "staticwebassets\\User\\plugins\\ekko-lightbox\\dist\\ekko-lightbox.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\ekko-lightbox\\dist\\ekko-lightbox.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\ekko-lightbox\\dist\\ekko-lightbox.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\ekko-lightbox\\dist\\ekko-lightbox.min.css",
+      "PackagePath": "staticwebassets\\User\\plugins\\ekko-lightbox\\dist\\ekko-lightbox.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\ekko-lightbox\\dist\\ekko-lightbox.min.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\ekko-lightbox\\dist\\ekko-lightbox.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\google-map\\gmap.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\google-map\\gmap.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\google-map\\images\\marker.png",
+      "PackagePath": "staticwebassets\\User\\plugins\\google-map\\images\\marker.png"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\instafeed\\instafeed.min.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\instafeed\\instafeed.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\jquery\\dist\\core.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\jquery\\dist\\core.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\User\\plugins\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\jquery\\dist\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\jquery\\dist\\jquery.slim.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\jquery\\dist\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\jquery\\dist\\jquery.slim.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\jquery\\dist\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\User\\plugins\\jquery\\dist\\jquery.slim.min.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\slick\\README.markdown",
+      "PackagePath": "staticwebassets\\User\\plugins\\slick\\README.markdown"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\slick\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\User\\plugins\\slick\\ajax-loader.gif"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\slick\\fonts\\slick.eot",
+      "PackagePath": "staticwebassets\\User\\plugins\\slick\\fonts\\slick.eot"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\slick\\fonts\\slick.svg",
+      "PackagePath": "staticwebassets\\User\\plugins\\slick\\fonts\\slick.svg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\slick\\fonts\\slick.ttf",
+      "PackagePath": "staticwebassets\\User\\plugins\\slick\\fonts\\slick.ttf"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\slick\\fonts\\slick.woff",
+      "PackagePath": "staticwebassets\\User\\plugins\\slick\\fonts\\slick.woff"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\slick\\slick-animation.min.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\slick\\slick-animation.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\slick\\slick-theme.css",
+      "PackagePath": "staticwebassets\\User\\plugins\\slick\\slick-theme.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\slick\\slick.css",
+      "PackagePath": "staticwebassets\\User\\plugins\\slick\\slick.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\slick\\slick.min.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\slick\\slick.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\smooth-scroll\\dist\\js\\smooth-scroll.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\smooth-scroll\\dist\\js\\smooth-scroll.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\smooth-scroll\\dist\\js\\smooth-scroll.min.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\smooth-scroll\\dist\\js\\smooth-scroll.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\smooth-scroll\\dist\\js\\smooth-scroll.polyfills.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\smooth-scroll\\dist\\js\\smooth-scroll.polyfills.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\smooth-scroll\\dist\\js\\smooth-scroll.polyfills.min.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\smooth-scroll\\dist\\js\\smooth-scroll.polyfills.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\syo-timer\\build\\jquery.syotimer.min.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\syo-timer\\build\\jquery.syotimer.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\themefisher-font\\Read Me.txt",
+      "PackagePath": "staticwebassets\\User\\plugins\\themefisher-font\\Read Me.txt"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\themefisher-font\\demo-files\\demo.css",
+      "PackagePath": "staticwebassets\\User\\plugins\\themefisher-font\\demo-files\\demo.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\themefisher-font\\demo-files\\demo.js",
+      "PackagePath": "staticwebassets\\User\\plugins\\themefisher-font\\demo-files\\demo.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\themefisher-font\\demo.html",
+      "PackagePath": "staticwebassets\\User\\plugins\\themefisher-font\\demo.html"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\themefisher-font\\fonts\\themefisher-font.eot",
+      "PackagePath": "staticwebassets\\User\\plugins\\themefisher-font\\fonts\\themefisher-font.eot"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\themefisher-font\\fonts\\themefisher-font.svg",
+      "PackagePath": "staticwebassets\\User\\plugins\\themefisher-font\\fonts\\themefisher-font.svg"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\themefisher-font\\fonts\\themefisher-font.ttf",
+      "PackagePath": "staticwebassets\\User\\plugins\\themefisher-font\\fonts\\themefisher-font.ttf"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\themefisher-font\\fonts\\themefisher-font.woff",
+      "PackagePath": "staticwebassets\\User\\plugins\\themefisher-font\\fonts\\themefisher-font.woff"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\themefisher-font\\selection.json",
+      "PackagePath": "staticwebassets\\User\\plugins\\themefisher-font\\selection.json"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\User\\plugins\\themefisher-font\\style.css",
+      "PackagePath": "staticwebassets\\User\\plugins\\themefisher-font\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\kk\\source\\repos\\OnlineJewelleryStore\\OnlineJewelleryStore\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.OnlineJewelleryStore.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.OnlineJewelleryStore.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.OnlineJewelleryStore.props",
+      "PackagePath": "build\\OnlineJewelleryStore.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.OnlineJewelleryStore.props",
+      "PackagePath": "buildMultiTargeting\\OnlineJewelleryStore.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.OnlineJewelleryStore.props",
+      "PackagePath": "buildTransitive\\OnlineJewelleryStore.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

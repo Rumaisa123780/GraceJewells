@@ -1,0 +1,133 @@
+﻿@model OnlineJewelleryStore.Models.UserRegMst;
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="utf-8">
+    <title>GRACE JEWELLS</title>
+
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Construction Html5 Template">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="author" content="Themefisher">
+    <meta name="generator" content="Themefisher Constra HTML Template v1.0">
+
+
+    <meta name="theme-name" content="aviato" />
+
+
+    <link rel="shortcut icon" type="image/x-icon" href="~/Admin/img/favicon.png" />
+
+
+    <link rel="stylesheet" href="~/User/plugins/themefisher-font/style.css">
+
+    <link rel="stylesheet" href="~/User/plugins/bootstrap/css/bootstrap.min.css">
+
+
+    <link rel="stylesheet" href="~/User/plugins/animate/animate.css">
+
+    <link rel="stylesheet" href="~/User/plugins/slick/slick.css">
+    <link rel="stylesheet" href="~/User/plugins/slick/slick-theme.css">
+
+
+    <link rel="stylesheet" href="~/User/css/style.css">
+
+</head>
+
+<body id="body">
+
+    <section class="signin-page account">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 col-md-offset-3">
+                    <div class="block text-center">
+                        <a class="logo">
+                            <img src="~/Admin/img/logo.png" alt="logo" width="120px">
+                        </a>
+                        <h2 class="text-center">Create Your Account</h2>
+                        <form class="text-left clearfix" asp-controlle="UserAuth" asp-action="Register" method="post" enctype="multipart/form-data">
+                            <div class="form-group">
+                                <input type="text" asp-for="Fname" name="Fname" class="form-control" placeholder="First Name" required>
+                                <span asp-validation-for="Fname" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" asp-for="Lname" name="Lname" class="form-control" placeholder="Last Name" required>
+                                <span asp-validation-for="Lname" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" asp-for="Email" name="Email" class="form-control" placeholder="Email" required>
+                                <span asp-validation-for="Email" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="password" asp-for="Password" name="Password" class="form-control" placeholder="Password" required>
+                                <span asp-validation-for="Password" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" asp-for="MobileNo" name="MobileNo" class="form-control" placeholder="Mobile Number" required>
+                                <span asp-validation-for="MobileNo" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" asp-for="Address" name="Address" class="form-control" placeholder="Address">
+                                <span asp-validation-for="Address" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" asp-for="City" name="City" class="form-control" placeholder="City">
+                                <span asp-validation-for="City" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" asp-for="State" name="State" class="form-control" placeholder="State">
+                                <span asp-validation-for="State" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="hidden" asp-for="Role" value="user" name="Role" class="form-control" placeholder="Role">
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-main text-center">Register</button>
+                            </div>
+                        </form>
+
+                        <p class="mt-20">Already hava an account ?<a asp-controller="UserAuth" asp-action="Login"> Login</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="~/User/plugins/jquery/dist/jquery.min.js"></script>
+
+    <script src="~/User/plugins/bootstrap/js/bootstrap.min.js"></script>
+
+    <script src="~/User/plugins/bootstrap-touchspin/dist/jquery.bootstrap-touchspin.min.js"></script>
+
+    <script src="~/User/plugins/instafeed/instafeed.min.js"></script>
+
+    <script src="~/User/plugins/ekko-lightbox/dist/ekko-lightbox.min.js"></script>
+
+    <script src="~/User/plugins/syo-timer/build/jquery.syotimer.min.js"></script>
+
+
+    <script src="~/User/plugins/slick/slick.min.js"></script>
+    <script src="~/User/plugins/slick/slick-animation.min.js"></script>
+
+
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCC72vZw-6tGqFyRhhg5CkF2fqfILn2Tsw"></script>
+    <script type="text/javascript" src="~/User/plugins/google-map/gmap.js"></script>
+
+    <script src="~/User/js/script.js"></script>
+
+
+    @section Scripts {
+        @{
+            await Html.RenderPartialAsync("_ValidationScriptsPartial");
+        }
+    }
+
+
+</body>
+</html>

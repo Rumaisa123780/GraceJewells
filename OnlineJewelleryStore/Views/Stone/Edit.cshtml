@@ -1,0 +1,79 @@
+﻿@model OnlineJewelleryStore.Models.StoneMst
+<div class="form-container">
+    <div class="custom-card">
+        <h2>Edit Stone Deatil</h2>
+
+        <form asp-controller="Stone" asp-action="Edit" method="post" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <input type="hidden" asp-for="StoneId" />
+            <input type="hidden" asp-for="StyleCode" />
+
+            <div class="mb-3">
+                <label asp-for="StoneName" class="form-label">Stone Name</label>
+                <input asp-for="StoneName" class="form-control" />
+                <span asp-validation-for="StoneName" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="StoneDescription" class="form-label">Description</label>
+                <input asp-for="StoneDescription" class="form-control" />
+                <span asp-validation-for="StoneDescription" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="StoneQuality" class="form-label">Quality</label>
+                <input asp-for="StoneQuality" class="form-control" />
+                <span asp-validation-for="StoneQuality" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="StoneWeight" class="form-label">Weight</label>
+                <input asp-for="StoneWeight" class="form-control" />
+                <span asp-validation-for="StoneWeight" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="StoneSize" class="form-label">Size</label>
+                <input asp-for="StoneSize" class="form-control" />
+                <span asp-validation-for="StoneSize" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="StoneColor" class="form-label">Color</label>
+                <input asp-for="StoneColor" class="form-control" />
+                <span asp-validation-for="StoneColor" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="StoneAmt" class="form-label">Price</label>
+                <input asp-for="StoneAmt" class="form-control" />
+                <span asp-validation-for="StoneAmt" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Current Image</label><br />
+                <img src="~/uploads/@Model.StoneImg" width="100" class="rounded shadow-sm mb-2" alt="Current Image" />
+                <input type="hidden" value="@Model.StoneImg" name="oldImage" />
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="StoneImg" class="form-label">Upload New Image</label>
+                <input asp-for="StoneImg" type="file" name="file" class="form-control" />
+                <span asp-validation-for="StoneImg" class="text-danger"></span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mt-4">
+                <a asp-controller="Stone" asp-action="List" class="btn-back">← Back to List</a>
+                <button type="submit" class="btn btn-create px-4">Save</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+ }

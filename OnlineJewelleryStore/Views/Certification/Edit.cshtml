@@ -1,0 +1,32 @@
+﻿@model OnlineJewelleryStore.Models.CertifyMst
+
+<div class="form-container">
+    <div class="custom-card">
+        <h2>Edit Certificate</h2>
+
+        <form asp-controller="Certification" asp-action="Edit" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <input type="hidden" asp-for="CertifyId" />
+
+            <div class="mb-3">
+                <label asp-for="CertifyType" class="form-label">Certificate Name</label>
+                <input asp-for="CertifyType" class="form-control" placeholder="e.g. BIS, IGI, etc." />
+                <span asp-validation-for="CertifyType" class="text-danger"></span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mt-4">
+                <a asp-controller="Certification" asp-action="List" class="btn-back">← Back to List</a>
+                <button type="submit" class="btn btn-create px-4">Save Changes</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+ } 

@@ -1,0 +1,102 @@
+﻿@model OnlineJewelleryStore.Models.StoneMst
+@{
+	Layout = "~/Views/Shared/_UserLayout.cshtml";
+}
+
+<section class="single-product">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-6">
+				<h1 class="page-name">Collection</h1>
+				<ol class="breadcrumb">
+					<li><a asp-controller="User" asp-action="Index">Home</a></li>
+					<li class="active">Gold</li>
+				</ol>
+			</div>
+		</div>
+		<div class="row mt-20">
+			<div class="col-md-5">
+				<div class="single-product-slider">
+					<div id='carousel-custom' class='carousel slide' data-ride='carousel'>
+						<div class='carousel-outer'>
+							<!-- me art lab slider -->
+							<div class='carousel-inner '>
+								<div class='item active'>
+									<img src='~/Uploads/@Model.StoneImg' alt='' data-zoom-image="images/shop/single-products/product-1.jpg" />
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-7">
+				<div class="single-product-details">
+					<h2>@Model.StoneName</h2>
+					<p class="product-price">Rs. @Model.StoneAmt</p>
+
+					<p class="product-description mt-20">
+						@Model.StoneDescription
+					</p>
+					<div class="product-category">
+						<span>Color:</span>
+						<ul>
+							<li>@Model.StoneColor</li>
+						</ul>
+					</div>
+					<div class="product-category">
+						<span>Brand:</span>
+						<ul>
+							<li>@Model.StyleCodeNavigation.Brand.BrandType</li>
+						</ul>
+					</div>
+					<div class="product-category">
+						<span>Categories:</span>
+						<ul>
+							<li>@Model.StyleCodeNavigation.Cat.CatName</li>
+						</ul>
+					</div>
+					<form asp-controller="User" asp-action="AddToCart" method="post">
+						<input type="hidden" name="styleCode" value="@Model.StyleCode" />
+						<input type="hidden" name="productType" value="Stone" />
+
+						<div class="product-quantity">
+							<span>Quantity:</span>
+							<div class="product-quantity-slider">
+								<input id="product-quantity" type="number" min="1" max="3" value="1" name="productQuantity">
+							</div>
+						</div>
+
+						<button type="submit" class="btn btn-main mt-20">Add To Cart</button>
+					</form>
+				</div>
+			</div>
+		</div>
+		<div class="row mt-20">
+			<div class="col-12 mt-4">
+				<div class="gold-card">
+					<h4>Gold Detail</h4>
+					<div class="card-info">
+						<div class="info-block">
+							<h5>Quality</h5>
+							<p>@Model.StoneQuality</p>
+						</div>
+						<div class="info-block">
+							<h5>Size</h5>
+							<p>@Model.StoneSize</p>
+						</div>
+						<div class="info-block">
+							<h5>Weight</h5>
+							<p>@Model.StoneWeight</p>
+						</div>
+						<div class="info-block">
+							<h5>Certificate</h5>
+							<p>@Model.StyleCodeNavigation.Certify.CertifyType</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</div>
+</section>
+

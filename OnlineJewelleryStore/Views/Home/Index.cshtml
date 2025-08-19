@@ -1,0 +1,104 @@
+﻿
+<div class="container-fluid pt-4 px-4 bg-color">
+    <div class="row g-4">
+        <div class="col-sm-6 col-xl-4">
+            <div class="custom-card rounded d-flex align-items-center justify-content-between p-4 shadow">
+                <i class="fa fa-tags fa-2x text-primary"></i>
+                <div class="ms-3">
+                    <p class="mb-2">Total Brand</p>
+                    <h6 class="mb-0">@ViewBag.TotalBrands</h6>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6 col-xl-4">
+            <div class="custom-card rounded d-flex align-items-center justify-content-between p-4 shadow">
+                <i class="fa fa-layer-group fa-2x text-primary"></i>
+                <div class="ms-3">
+                    <p class="mb-2">Total Categories</p>
+                    <h6 class="mb-0">@ViewBag.TotalCategories</h6>
+                </div>
+            </div>
+        </div>
+            <div class="col-sm-6 col-xl-4">
+            <div class="custom-card rounded d-flex align-items-center justify-content-between p-4 shadow">
+                <i class="fa fa-users fa-2x text-primary"></i>
+                    <div class="ms-3">
+                        <p class="mb-2">Total Users</p>
+                    <h6 class="mb-0">@ViewBag.TotalUsers</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-xl-4">
+            <div class="custom-card rounded d-flex align-items-center justify-content-between p-4 shadow">
+                <i class="fa fa-gem fa-2x text-primary"></i>
+                    <div class="ms-3">
+                        <p class="mb-2">Total Diamond Product</p>
+                    <h6 class="mb-0">@ViewBag.TotalDiamondProduct</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-xl-4">
+            <div class="custom-card rounded d-flex align-items-center justify-content-between p-4 shadow">
+                <i class="fa fa-coins fa-2x text-primary"></i>
+                    <div class="ms-3">
+                    <p class="mb-2">Total Gold Product</p>
+                    <h6 class="mb-0">@ViewBag.TotalGoldProduct</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-xl-4">
+            <div class="custom-card rounded d-flex align-items-center justify-content-between p-4 shadow">
+                <i class="fa fa-star fa-2x text-primary"></i>
+                    <div class="ms-3">
+                    <p class="mb-2">Total Stone Product</p>
+                    <h6 class="mb-0">@ViewBag.TotalStoneProduct</h6>
+                    </div>
+                </div>
+            </div>
+    </div>
+
+    <div class="list-table rounded p-4 mt-4 shadow">
+        <div class="d-flex align-items-center justify-content-between mb-4">
+            <h6 class="mb-0">Recent Orders</h6>
+            <a asp-controller="Home" asp-action="ExportOrdersReport" class="btn btn-create">
+                Generate Report
+            </a>
+        </div>
+        <div class="table-responsive">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>User ID</th>
+                        <th>Name</th>
+                        <th>Address</th>
+                        <th>City</th>
+                        <th>Product</th>
+                        <th>Quantity</th>
+                        <th>Unit Price</th>
+                        <th>Total</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                     @foreach (var item in ViewBag.LatestOrders as List<OrderDetailsMst>)
+                    {
+                        <tr>
+                            <td>ORD-@item.OrderId</td>
+                            <td>USR-@item.Order.UserId</td>
+                            <td>@item.Order.FullName</td>
+                            <td>@item.Order.Address</td>
+                            <td>@item.Order.City</td>
+                            <td>@item.ProductType</td>
+                            <td>@item.Quantity</td>
+                            <td>Rs. @item.UnitPrice</td>
+                            <td>Rs. @item.SubTotal</td>
+                            <td>@item.Order.OrderDate</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>

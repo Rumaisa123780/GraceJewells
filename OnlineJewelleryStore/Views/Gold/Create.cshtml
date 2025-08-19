@@ -1,0 +1,75 @@
+﻿@model OnlineJewelleryStore.Models.GoldMst
+
+
+<div class="form-container">
+    <div class="custom-card">
+        <h2>Add New Gold</h2>
+
+        <form asp-controller="Gold" asp-action="Create" method="post" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="StyleCode" class="form-label">Style Code</label>
+                <select asp-for="StyleCode" class="form-control" asp-items="ViewBag.StyleCodes">
+                    <option>Select Style Code</option>
+                </select>
+                <span asp-validation-for="StyleCode" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="GoldName" class="form-label">Gold Name</label>
+                <input asp-for="GoldName" class="form-control" />
+                <span asp-validation-for="GoldName" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="GoldDescription" class="form-label">Description</label>
+                <input asp-for="GoldDescription" class="form-control" />
+                <span asp-validation-for="GoldDescription" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="GoldCarat" class="form-label">Carat</label>
+                <input asp-for="GoldCarat" class="form-control" />
+                <span asp-validation-for="GoldCarat" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="GoldWeight" class="form-label">Weight</label>
+                <input asp-for="GoldWeight" class="form-control" />
+                <span asp-validation-for="GoldWeight" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="GoldPurity" class="form-label">Purity</label>
+                <input asp-for="GoldPurity" class="form-control" />
+                <span asp-validation-for="GoldPurity" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="GoldAmt" class="form-label">Price</label>
+                <input asp-for="GoldAmt" class="form-control" />
+                <span asp-validation-for="GoldAmt" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="GoldImg" class="form-label">Gold Image</label>
+                <input asp-for="GoldImg" type="file" name="file" class="form-control" />
+                <span asp-validation-for="GoldImg" class="text-danger"></span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mt-4">
+                <a asp-controller="Gold" asp-action="List" class="btn-back">← Back to List</a>
+                <button type="submit" class="btn btn-create px-4">Create</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+ }
+

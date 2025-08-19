@@ -1,0 +1,74 @@
+﻿@model IEnumerable<OnlineJewelleryStore.Models.GoldMst>
+@{
+	Layout = "~/Views/Shared/_UserLayout.cshtml";
+}
+
+<section class="page-header">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12">
+				<div class="content">
+					<h1 class="page-name">Collection</h1>
+					<ol class="breadcrumb">
+						<li><a asp-controller="User" asp-action="Index">Home</a></li>
+						<li class="active">Gold</li>
+					</ol>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+<section class="products section">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-3">
+				<div class="widget">
+					<h4 class="widget-title">Categories</h4>
+					<form method="get" asp-action="Gold">
+						<select class="form-control" name="categoryId" onchange="this.form.submit();" asp-items="ViewBag.Categories">
+							<option selected>-- Filter by Category --</option>
+						</select>
+					</form>	
+				</div>
+			</div>
+			<div class="col-md-9">
+				<div class="row">
+					@foreach (var item in Model)
+					{
+						<div class="col-md-4">
+							<div class="product-item">
+								<div class="product-thumb">
+									<img class="img-responsive" src="~/Uploads/@item.GoldImg" alt="product-img" />
+									<div class="preview-meta">
+										<ul>
+											<li>
+												<a asp-controller="User" asp-action="GoldSingleProduct" asp-route-id="@item.GoldId"><i class="tf-ion-android-cart"></i></a>
+											</li>
+										</ul>
+									</div>
+								</div>
+								<div class="product-content">
+									<h4>@item.GoldName</h4>
+									<p class="price">Rs. @item.GoldAmt</p>
+								</div>
+							</div>
+						</div>
+					}
+
+					@if (ViewBag.Error != null)
+					{
+						<div class="alert alert-warning mt-3">
+							@ViewBag.Error
+						</div>
+					}
+				</div>
+			</div>
+
+		</div>
+	</div>
+</section>
+
+
+

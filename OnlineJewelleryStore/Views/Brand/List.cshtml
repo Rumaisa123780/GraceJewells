@@ -1,0 +1,42 @@
+﻿@model IEnumerable<OnlineJewelleryStore.Models.BrandMst>
+
+<div class="list-container">
+    <div class="list-table">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2>Manage Brands</h2>
+            <a asp-controller="Brand" asp-action="Create" class="btn btn-create px-4">
+                + Add Brand
+            </a>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Brand ID</th>
+                        <th>Brand Name</th>
+                        <th style="width: 100px;">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>BR-@item.BrandId</td>
+                            <td>@item.BrandType</td>
+                            <td class="action-buttons">
+                                <a asp-controller="Brand" asp-action="Edit" asp-route-id="@item.BrandId" class="btn-icon" title="Edit">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <a asp-controller="Brand" asp-action="Delete" asp-route-id="@item.BrandId" class="btn-icon" title="Delete">
+                                    <i class="fas fa-trash-alt"></i>
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+

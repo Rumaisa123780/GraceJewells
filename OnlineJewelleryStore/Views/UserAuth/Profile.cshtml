@@ -1,0 +1,69 @@
+﻿@model OnlineJewelleryStore.Models.UserRegMst;
+@{
+    Layout = "~/Views/Shared/_UserLayout.cshtml";
+}
+
+<section class="page-header">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="content">
+                    <h1 class="page-name">Profile Detail</h1>
+                    <ol class="breadcrumb">
+                        <li><a asp-controller="User" asp-action="Index">Home</a></li>
+                        <li class="active">my account</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="user-dashboard page-wrapper">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="dashboard-wrapper dashboard-user-profile">
+                    <div class="media">
+                        <form asp-controller="UserAuth" asp-action="Profile" method="post" enctype="multipart/form-data">
+                            <input type="hidden" asp-for="UserId" />
+
+                        <div class="pull-left text-center">
+                            <img class="media-object user-img" src="~/Uploads/@Model.ProfileImage" alt="Image">
+                            <input type="file" name="file" class="Profile-Image-Input" />
+                        </div>
+                        <div class="media-body">
+                            <ul class="user-profile-list">
+                                    <li><label class="Profile-Label">Fisrt Name:</label><input class="Profile-input" type="text" asp-for="Fname"  />
+                                    <span asp-validation-for="Fname" class="text-danger"></span>    
+                                    </li>
+                                    <li><label class="Profile-Label">Last Name:</label><input class="Profile-input" type="text" asp-for="Lname" />
+                                    <span asp-validation-for="Lname" class="text-danger"></span>    
+                                    </li>
+                                    <li><label class="Profile-Label">Mobile No:</label><input class="Profile-input" type="text" asp-for="MobileNo" />
+                                    <span asp-validation-for="MobileNo" class="text-danger"></span>    
+                                    </li>
+                                    <li><label class="Profile-Label">Address:</label><input class="Profile-input" type="text" asp-for="Address" />
+                                    <span asp-validation-for="Address" class="text-danger"></span>    
+                                    </li>
+                                    <li><label class="Profile-Label">City:</label><input class="Profile-input" type="text" asp-for="City" />
+                                    <span asp-validation-for="City" class="text-danger"></span>    
+                                    </li>
+                                    <li><label class="Profile-Label">State</label><input class="Profile-input" type="text" asp-for="State"  />
+                                    <span asp-validation-for="State" class="text-danger"></span>    
+                                    </li>
+                            </ul>
+                        </div>
+                            <button type="submit" class="btn btn-main mt-5">Update Profile</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,41 @@
+﻿@model IEnumerable<OnlineJewelleryStore.Models.CatMst>
+
+<div class="list-container">
+    <div class="list-table">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2>Manage Category</h2>
+            <a asp-controller="Category" asp-action="Create" class="btn btn-create px-4">
+                + Add Category
+            </a>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Category ID</th>
+                        <th>Category Name</th>
+                        <th style="width: 100px;">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>CT-@item.CatId</td>
+                            <td>@item.CatName</td>
+                            <td class="action-buttons">
+                                <a asp-controller="Category" asp-action="Edit" asp-route-id="@item.CatId" class="btn-icon" title="Edit">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <a asp-controller="Category" asp-action="Delete" asp-route-id="@item.CatId" class="btn-icon" title="Delete">
+                                    <i class="fas fa-trash-alt"></i>
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

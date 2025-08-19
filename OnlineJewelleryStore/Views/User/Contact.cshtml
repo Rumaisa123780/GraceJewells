@@ -1,0 +1,114 @@
+﻿@model OnlineJewelleryStore.Models.Inquiry
+@{
+    Layout = "~/Views/Shared/_UserLayout.cshtml";
+}
+
+<section class="page-header">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12">
+				<div class="content">
+					<h1 class="page-name">Contact Us</h1>
+					<ol class="breadcrumb">
+						<li><a asp-controller="User" asp-action="Index" >Home</a></li>
+						<li class="active">contact</li>
+					</ol>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+
+
+<section class="page-wrapper">
+	<div class="contact-section">
+		<div class="container">
+			<div class="row">
+				<!-- Contact Form -->
+				<div class="contact-form col-md-6 ">
+					<form asp-controller="User" asp-action="Contact" id="contact-form" method="post">
+
+						<div class="form-group">
+							<input asp-for="Name" type="text" placeholder="Your Name" class="form-control" id="name">
+							<span asp-validation-for="Name" class="text-danger"></span>
+						</div>
+
+						<div class="form-group">
+							<input asp-for="Email" type="email" placeholder="Your Email" class="form-control" id="email">
+							<span asp-validation-for="Email" class="text-danger"></span>
+						</div>
+
+						<div class="form-group">
+							<input asp-for="Subject" type="text" placeholder="Subject" class="form-control" id="subject">
+							<span asp-validation-for="Subject" class="text-danger"></span>
+						</div>
+
+						<div class="form-group">
+							<textarea asp-for="Message" rows="6" placeholder="Message" class="form-control" id="message"></textarea>
+							<span asp-validation-for="Message" class="text-danger"></span>
+						</div>
+
+						@if (ViewBag.Message != null)
+						{
+							<div class="alert alert-success" id="success-message">@ViewBag.Message</div>
+						}
+
+						<div id="cf-submit">
+							<input type="submit" id="contact-submit" class="btn btn-transparent" value="Submit">
+						</div>
+
+					</form>
+				</div>
+				<!-- ./End Contact Form -->
+				<!-- Contact Details -->
+				<div class="contact-details col-md-6 ">
+					<div class="google-map">
+						<div id="map"></div>
+					</div>
+					<ul class="contact-short-info">
+						<li>
+							<i class="tf-ion-ios-home"></i>
+							<span>Aptech North Nazimabad, Karachi, Pakistan</span>
+						</li>
+						<li>
+							<i class="tf-ion-android-phone-portrait"></i>
+							<span>Phone: +92 300 1234567</span>
+						</li>
+						<li>
+							<i class="tf-ion-android-globe"></i>
+							<span>Fax: +92 21 34567890</span>
+						</li>
+						<li>
+							<i class="tf-ion-android-mail"></i>
+							<span>Email: info@gracejewells.com</span>
+						</li>
+					</ul>
+					<!-- Footer Social Links -->
+					<div class="social-icon">
+						<ul>
+							<li><a class="fb-icon" href="https://www.facebook.com/themefisher"><i class="tf-ion-social-facebook"></i></a></li>
+							<li><a href="https://www.twitter.com/themefisher"><i class="tf-ion-social-twitter"></i></a></li>
+							<li><a href="https://themefisher.com/"><i class="tf-ion-social-dribbble-outline"></i></a></li>
+							<li><a href="https://themefisher.com/"><i class="tf-ion-social-googleplus-outline"></i></a></li>
+							<li><a href="https://themefisher.com/"><i class="tf-ion-social-pinterest-outline"></i></a></li>
+						</ul>
+					</div>
+					<!--/. End Footer Social Links -->
+				</div>
+				<!-- / End Contact Details -->
+
+
+
+			</div> <!-- end row -->
+		</div> <!-- end container -->
+	</div>
+</section>
+
+
+@section Scripts {
+	@{
+		await Html.RenderPartialAsync("_ValidationScriptsPartial");
+	}
+}
